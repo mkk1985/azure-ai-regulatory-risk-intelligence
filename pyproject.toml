@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azure-ai-regulatory-risk-intelligence"
+version = "0.1.0"
+description = "Source-grounded change triage and accountable human review"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["regintel*"]

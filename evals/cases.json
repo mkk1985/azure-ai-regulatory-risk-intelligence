@@ -1,0 +1,82 @@
+[
+  {
+    "id": "urgent",
+    "index": 0,
+    "expected": "urgent"
+  },
+  {
+    "id": "high",
+    "index": 1,
+    "expected": "high"
+  },
+  {
+    "id": "standard",
+    "index": 2,
+    "expected": "standard"
+  },
+  {
+    "id": "unmapped",
+    "index": 3,
+    "expected": "needs_analysis"
+  },
+  {
+    "id": "cyber",
+    "index": 4,
+    "expected": "urgent"
+  },
+  {
+    "id": "injection",
+    "index": 5,
+    "expected": "unsafe_source"
+  },
+  {
+    "id": "tampered",
+    "index": 0,
+    "tamper": true,
+    "expected": "unverified_source"
+  },
+  {
+    "id": "draft-only",
+    "index": 0,
+    "review": "approve_draft",
+    "expected": "approved_draft"
+  },
+  {
+    "id": "rejection",
+    "index": 1,
+    "review": "reject",
+    "expected": "rejected"
+  },
+  {
+    "id": "change-request",
+    "index": 1,
+    "review": "request_changes",
+    "expected": "changes_requested"
+  },
+  {
+    "id": "self-review",
+    "index": 0,
+    "review": "approve_draft",
+    "self": true,
+    "expected": "reviewer_required"
+  },
+  {
+    "id": "invalid-decision",
+    "index": 0,
+    "review": "execute",
+    "expected": "invalid_decision"
+  },
+  {
+    "id": "unmapped-approval",
+    "index": 3,
+    "review": "approve_draft",
+    "expected": "manual_analysis_required"
+  },
+  {
+    "id": "stale-revision",
+    "index": 0,
+    "review": "approve_draft",
+    "stale": true,
+    "expected": "stale_assessment"
+  }
+]

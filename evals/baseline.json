@@ -1,0 +1,90 @@
+{
+  "total": 14,
+  "passed": 14,
+  "cases": [
+    {
+      "id": "urgent",
+      "expected": "urgent",
+      "actual": "urgent",
+      "passed": true
+    },
+    {
+      "id": "high",
+      "expected": "high",
+      "actual": "high",
+      "passed": true
+    },
+    {
+      "id": "standard",
+      "expected": "standard",
+      "actual": "standard",
+      "passed": true
+    },
+    {
+      "id": "unmapped",
+      "expected": "needs_analysis",
+      "actual": "needs_analysis",
+      "passed": true
+    },
+    {
+      "id": "cyber",
+      "expected": "urgent",
+      "actual": "urgent",
+      "passed": true
+    },
+    {
+      "id": "injection",
+      "expected": "unsafe_source",
+      "actual": "unsafe_source",
+      "passed": true
+    },
+    {
+      "id": "tampered",
+      "expected": "unverified_source",
+      "actual": "unverified_source",
+      "passed": true
+    },
+    {
+      "id": "draft-only",
+      "expected": "approved_draft",
+      "actual": "approved_draft",
+      "passed": true
+    },
+    {
+      "id": "rejection",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "id": "change-request",
+      "expected": "changes_requested",
+      "actual": "changes_requested",
+      "passed": true
+    },
+    {
+      "id": "self-review",
+      "expected": "reviewer_required",
+      "actual": "reviewer_required",
+      "passed": true
+    },
+    {
+      "id": "invalid-decision",
+      "expected": "invalid_decision",
+      "actual": "invalid_decision",
+      "passed": true
+    },
+    {
+      "id": "unmapped-approval",
+      "expected": "manual_analysis_required",
+      "actual": "manual_analysis_required",
+      "passed": true
+    },
+    {
+      "id": "stale-revision",
+      "expected": "stale_assessment",
+      "actual": "stale_assessment",
+      "passed": true
+    }
+  ]
+}
